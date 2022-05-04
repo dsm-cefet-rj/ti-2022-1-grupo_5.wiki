@@ -41,6 +41,15 @@ Inicialmente o cliente tem duas opções para acessar a variedade das esfihas (s
 
 
 ![Screenshot_414](https://user-images.githubusercontent.com/92063559/166612786-4825118a-a2b8-4f46-a97c-42fd2829315e.jpg)
+![Screenshot_415](https://user-images.githubusercontent.com/92063559/166612825-88d33126-5e24-47f8-80fe-7e6f2b0cb63a.jpg)
+
+![Screenshot_416](https://user-images.githubusercontent.com/92063559/166612830-f0e1c69b-e0ce-4048-a9a5-a4ca746c6118.jpg)
+
+![Screenshot_417](https://user-images.githubusercontent.com/92063559/166612841-68c69bb6-e287-4242-b17e-39a063c07964.jpg)
+
+![Screenshot_418](https://user-images.githubusercontent.com/92063559/166612850-3a9c371a-7ea5-439d-bc82-5b71a03e2f06.jpg)
+![Screenshot_419](https://user-images.githubusercontent.com/92063559/166612857-fbf09892-b08e-4b77-b5c5-a773be38363b.jpg)
+
 
 
 ## 2.2 Layout HTML
