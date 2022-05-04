@@ -3,12 +3,12 @@
 
 ## 1.1 Nome/Propósito
 
-Esfiháiéié é uma plataforma de entregas delivery de esfihas. Sua proposta é que utilizando um aparelho móvel ou um computador, o consumidor consiga encomendar suas esfihas com seu determinado sabor, do conforto de casa recebendo-as por entregadores na sua residência.
+Esfiháiéié é uma plataforma de delivery de esfihas. Sua proposta é que utilizando um aparelho móvel ou um computador, o consumidor consiga encomendar suas esfihas com seu determinado sabor, do conforto de casa recebendo-as por entregadores na sua residência.
 
 
 ## 1.2 Business Case
 
-No mundo atual, a praticidade e conforto são requisitos bastante relevantes para os consumidores, o intuito desse software é facilitar o processo de pedido e entrega dos clientes podendo fazer esses pedidos de esfihas sem precisar sair do seu lugar através de um computador ou aparelho móvel, evitando ter que se encaminhar até o estabelecimento. Além disso, o cliente recebe os seus produtos em casa com um frete adaptado e compreensível ao consumidor.
+No mundo atual, a praticidade e conforto são requisitos bastante relevantes para os consumidores, levando esses requisitos em consideração, o objetivo desse software é facilitar o processo de pedido e entrega dos clientes, podendo fazer esses pedidos de esfihas sem precisar sair do próprio lugar através de um computador ou aparelho móvel utilizando um sistema prático, evitando ter que se encaminhar até o estabelecimento. Além disso, o cliente recebe os seus produtos em casa com um frete adaptado e compreensível ao consumidor.
 
 
 
