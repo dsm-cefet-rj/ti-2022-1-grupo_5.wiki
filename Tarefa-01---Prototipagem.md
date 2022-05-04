@@ -40,5 +40,7 @@ Inicialmente o cliente tem duas opções para acessar a variedade das esfihas (s
 ## 2.1 Layout Figma
 
 
+![Screenshot_414](https://user-images.githubusercontent.com/92063559/166612786-4825118a-a2b8-4f46-a97c-42fd2829315e.jpg)
+
 
 ## 2.2 Layout HTML
