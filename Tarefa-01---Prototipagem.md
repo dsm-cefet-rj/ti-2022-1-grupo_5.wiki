@@ -50,3 +50,6 @@ Inicialmente o cliente tem duas opções para acessar a variedade das esfihas (s
 
 
 ## 2.2 Layout HTML
+![Screenshot_422](https://user-images.githubusercontent.com/92063559/166613324-47723ced-759e-436b-9e78-c4d84a572989.jpg)
+![Screenshot_421](https://user-images.githubusercontent.com/92063559/166613330-34aa3918-2120-4854-a468-f8548b766cbf.jpg)
+
