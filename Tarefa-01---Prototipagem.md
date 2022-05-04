@@ -34,6 +34,7 @@ Inicialmente o cliente tem duas opções para acessar a variedade das esfihas (s
 * Histórico de pedidos (1 caso de uso - R)
 * Manutenção de administradores (4 casos de uso - CRUD)
 * Relatório de pedidos e renda gerada (1 caso de uso - R)
+Total: 18 casos de uso.
 
 
 # 2 Prototipagem do fluxo principal
