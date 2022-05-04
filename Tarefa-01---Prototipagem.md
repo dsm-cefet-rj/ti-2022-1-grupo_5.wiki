@@ -37,3 +37,8 @@ Inicialmente o cliente tem duas opções para acessar a variedade das esfihas (s
 
 
 # 2 Prototipagem do fluxo principal
+## 2.1 Layout Figma
+
+
+
+## 2.2 Layout HTML
