@@ -20,8 +20,8 @@ Inicialmente o cliente tem duas opções para acessar a variedade das esfihas (s
 
 ## 1.4 Entidades de Domínio
 
-* Administrador
-* Cliente
+* Usuário
+* Ingredientes
 * Produto
 * Pedido
 
@@ -30,9 +30,9 @@ Inicialmente o cliente tem duas opções para acessar a variedade das esfihas (s
 
 * Manutenção de compras (4 casos de uso - CRUD - Create, Read, Delete e Update)
 * Manutenção de produtos (4 casos de uso CRUD)
-* Manutenção de clientes (4 casos de uso - CRUD)
+* Manutenção de usuários (4 casos de uso - CRUD)
 * Histórico de pedidos (1 caso de uso - R)
-* Manutenção de administradores (4 casos de uso - CRUD)
+* Manutenção de ingredientes (4 casos de uso - CRUD)
 * Relatório de pedidos e renda gerada (1 caso de uso - R)
 
 
