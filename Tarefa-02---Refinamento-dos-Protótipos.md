@@ -42,25 +42,25 @@ Visualizar renda gerada|     |  X
 ---
 
 # PRIORIZAÇÃO DE REQUISITOS
-Funcionalidades| Priorização (1,2,3) | 
+Funcionalidades| Priorização | 
 :------------ | :----------------: 
-Criar nova conta      |     
-Entrar na conta       |      
-Sair da conta         | 
-Recuperar senha       |    
-Criar nova senha      | 
-Inserir produtos      |   
-Visualizar produtos   | 
-Deletar produtos      |        
-Atualizar produtos no carrinho|      
-Atualizar valores no carrinho|   
-Inserir ingredientes|    |  
-Visualizar ingredientes|  
-Atualizar ingredientes|      
-Deletar ingredientes |    
-Visualizar histórico de pedidos|    
-Visualizar relatório de pedidos|    
-Visualizar renda gerada|      
+Criar nova conta      | 1    
+Entrar na conta       | 2     
+Sair da conta         | 3
+Recuperar senha       | 4   
+Criar nova senha      | 5
+Inserir produtos      | 6  
+Visualizar produtos   | 7
+Deletar produtos      | 8      
+Atualizar produtos no carrinho| 9   
+Atualizar valores no carrinho|  10
+Inserir ingredientes|  11
+Visualizar ingredientes| 12 
+Atualizar ingredientes|  13   
+Deletar ingredientes |   14 
+Visualizar histórico de pedidos| 15    
+Visualizar relatório de pedidos|  16 
+Visualizar renda gerada|     17 
 ---
 
 
