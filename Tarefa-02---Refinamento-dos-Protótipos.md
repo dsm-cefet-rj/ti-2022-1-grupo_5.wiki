@@ -74,9 +74,9 @@ Visualizar renda gerada|     17
 
 # 5. Estilização dos HTMLs e Responsividade
 
-## [Tela Principal](https://user-images.githubusercontent.com/92063559/167888313-a72d2d55-fdd8-4a87-afe6-eb147f72e48e.mp4)
-## [Fazer Pedido](https://user-images.githubusercontent.com/92063559/167887168-c51453ef-aa44-4338-b62c-dbd095b2a150.mp4)
-## [Menu](https://user-images.githubusercontent.com/92063559/167886774-741e7067-fc0b-4ba4-8406-003d56e1c291.mp4)
+## 5.1 [Tela Principal](https://user-images.githubusercontent.com/92063559/167888313-a72d2d55-fdd8-4a87-afe6-eb147f72e48e.mp4)
+## 5.2 [Fazer Pedido](https://user-images.githubusercontent.com/92063559/167887168-c51453ef-aa44-4338-b62c-dbd095b2a150.mp4)
+## 5.3 [Menu](https://user-images.githubusercontent.com/92063559/167886774-741e7067-fc0b-4ba4-8406-003d56e1c291.mp4)
 
 
 
