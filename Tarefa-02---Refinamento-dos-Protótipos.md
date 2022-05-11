@@ -75,7 +75,7 @@ Visualizar renda gerada|
 # ESTILIZAÇÃO DOS HTMLs e RESPONSIVIDADE
 
 ## [Tela Principal](https://user-images.githubusercontent.com/92063559/167888313-a72d2d55-fdd8-4a87-afe6-eb147f72e48e.mp4)
-## [Fazer pedido](https://user-images.githubusercontent.com/92063559/167887168-c51453ef-aa44-4338-b62c-dbd095b2a150.mp4)
+## [Fazer Pedido](https://user-images.githubusercontent.com/92063559/167887168-c51453ef-aa44-4338-b62c-dbd095b2a150.mp4)
 ## [Menu](https://user-images.githubusercontent.com/92063559/167886774-741e7067-fc0b-4ba4-8406-003d56e1c291.mp4)
 
 
