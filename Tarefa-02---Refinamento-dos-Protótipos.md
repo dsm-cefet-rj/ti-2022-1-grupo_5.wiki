@@ -1,4 +1,4 @@
-# MATRIZ CRUD
+# 1. Matriz CRUD
 Funcionalidades /Entidades| Usuário | Pedidos | Produtos  | Ingredientes
 :------------ | :----------------: | :-----------: | :------------: | :------------:
 Criar nova conta      | C    |     |     |
@@ -19,7 +19,7 @@ Visualizar histórico de pedidos| R    |   R  |     |
 Visualizar relatório de pedidos|  R   |   R  |     |
 Visualizar renda gerada| R    |     |     |
 ---
-# MATRIZ PERFIL X FUNCIONALIDADE
+# 2. Matriz PERFIL x FUNCIONALIDADE
 Funcionalidades/Perfil| Cliente | Administrador| 
 :------------ | :----------------: | :----------------: 
 Criar nova conta      | X    | X   
@@ -41,23 +41,23 @@ Visualizar relatório de pedidos|    | X
 Visualizar renda gerada|     |  X 
 ---
 
-# PRIORIZAÇÃO DE REQUISITOS
+# 3. Priorização de Requisitos
 Funcionalidades| Priorização | 
 :------------ | :----------------: 
-Criar nova conta      | 1    
-Entrar na conta       | 2     
-Sair da conta         | 3
-Recuperar senha       | 4   
-Criar nova senha      | 5
-Inserir produtos      | 6  
-Visualizar produtos   | 7
-Deletar produtos      | 8      
-Atualizar produtos no carrinho| 9   
-Atualizar valores no carrinho|  10
-Inserir ingredientes|  11
-Visualizar ingredientes| 12 
-Atualizar ingredientes|  13   
-Deletar ingredientes |   14 
+Inserir produtos      | 1  
+Visualizar produtos   | 2
+Deletar produtos      | 3
+Criar nova conta      | 4    
+Entrar na conta       | 5     
+Sair da conta         | 6
+Recuperar senha       | 7   
+Criar nova senha      | 8      
+Inserir ingredientes|  9
+Visualizar ingredientes| 10 
+Atualizar ingredientes|  11   
+Deletar ingredientes |   12
+Atualizar produtos no carrinho| 13  
+Atualizar valores no carrinho|  14 
 Visualizar histórico de pedidos| 15    
 Visualizar relatório de pedidos|  16 
 Visualizar renda gerada|     17 
@@ -65,14 +65,14 @@ Visualizar renda gerada|     17
 
 
 
-# RESPONSABILIDADE POR ENTIDADE
+# 4. Responsabilidade por Entidade
 - Cliente - Letícia
 - Produto - Wesley
 - Pedido - Renan
 - Ingredientes – Rhyan
 
 
-# ESTILIZAÇÃO DOS HTMLs e RESPONSIVIDADE
+# 5. Estilização dos HTMLs e Responsividade
 
 ## [Tela Principal](https://user-images.githubusercontent.com/92063559/167888313-a72d2d55-fdd8-4a87-afe6-eb147f72e48e.mp4)
 ## [Fazer Pedido](https://user-images.githubusercontent.com/92063559/167887168-c51453ef-aa44-4338-b62c-dbd095b2a150.mp4)
