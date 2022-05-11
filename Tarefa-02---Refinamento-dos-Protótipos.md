@@ -28,17 +28,17 @@ Sair da conta         | X   |  X
 Recuperar senha       | X    |  X  
 Criar nova senha      | X    |  X  
 Inserir produtos      |   |    X
-Visualizar produtos   | X    |     
+Visualizar produtos   | X    | X    
 Deletar produtos      |     | X    
 Atualizar produtos no carrinho|      |  
 Atualizar valores no carrinho|     |  
 Inserir ingredientes|    |  X   
-Visualizar ingredientes|  X   |    
+Visualizar ingredientes| X   | X   
 Atualizar ingredientes|    | X   
-Deletar ingredientes |    |  X  
+Deletar ingredientes |    | X  
 Visualizar histórico de pedidos| X    | 
 Visualizar relatório de pedidos|    | X  
-Visualizar renda gerada|     |  X 
+Visualizar renda gerada|     | X 
 ---
 
 # 3. Priorização de Requisitos
