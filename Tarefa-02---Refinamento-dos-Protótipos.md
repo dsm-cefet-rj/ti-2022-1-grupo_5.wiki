@@ -1,16 +1,13 @@
 # 1. Matriz CRUD
 Funcionalidades /Entidades| Usuário | Pedidos | Produtos  | Ingredientes
 :------------ | :----------------: | :-----------: | :------------: | :------------:
-Criar nova conta      | C    |     |     |
-Entrar na conta       | R    |     |     |
-Sair da conta         |  R   |     |     |
-Recuperar senha       | U    |     |     |
-Criar nova senha      | C    |     |     |
+Manter conta      | CRUD    |     |     |
 Inserir produtos      |  UC  |     |UC     |
 Visualizar produtos   | R    |     |R     |
 Deletar produtos      |   D  |     |D     |
 Atualizar produtos no carrinho| U     |  U   |U     |
 Atualizar valores no carrinho|     |  U   |     |
+Remover produtos do carrinho|   D    |       |      |
 Solicitar pedido    |       | C   |     |
 Inserir ingredientes|  UC   |     |     | UC
 Visualizar ingredientes|  R   |     |     | R
@@ -22,17 +19,14 @@ Visualizar renda gerada| R    |     |     |
 ---
 # 2. Matriz PERFIL x FUNCIONALIDADE
 Funcionalidades/Perfil| Cliente | Administrador| 
-:------------ | :----------------: | :----------------: 
-Criar nova conta      | X    | X   
-Entrar na conta       | X    | X   
-Sair da conta         | X   |  X  
-Recuperar senha       | X    |  X  
-Criar nova senha      | X    |  X  
+:------------ | :----------------: | :----------------:  
+Manter conta     | X    |  X  
 Inserir produtos      |   |    X
 Visualizar produtos   | X    | X    
 Deletar produtos      |     | X    
 Atualizar produtos no carrinho|      |  
 Atualizar valores no carrinho|     |  
+Remover produtos do carrinho|  x  |
 Solicitar pedido    | X | X
 Inserir ingredientes|    |  X   
 Visualizar ingredientes| X   | X   
@@ -49,21 +43,18 @@ Priorização| Funcionalidades|
  1 | Inserir produtos 
  2 | Visualizar produtos
  3 | Deletar produtos
- 4 | Criar nova conta   
- 5 | Entrar na conta
- 6 | Sair da conta
- 7 | Recuperar senha
- 8 | Criar nova senha  
- 9 | Inserir ingredientes
- 10 | Visualizar ingredientes
- 11 | Atualizar ingredientes
- 12 | Deletar ingredientes
- 13 | Solicitar pedido
- 14 | Atualizar produtos no carrinho
- 15 | Atualizar valores no carrinho
- 16 | Visualizar histórico de pedidos
- 17 | Visualizar relatório de pedidos
- 18 | Visualizar renda gerada
+ 4 | Manter conta 
+ 5 | Inserir ingredientes
+ 6 | Visualizar ingredientes
+ 7 | Atualizar ingredientes
+ 8 | Deletar ingredientes
+ 9 | Solicitar pedido
+ 10 | Remover produtos do carrinho
+ 11 | Atualizar produtos no carrinho
+ 12 | Atualizar valores no carrinho
+ 13 | Visualizar histórico de pedidos
+ 14 | Visualizar relatório de pedidos
+ 15 | Visualizar renda gerada
 ---
 
 
