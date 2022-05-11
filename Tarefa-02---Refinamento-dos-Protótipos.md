@@ -48,7 +48,7 @@ Visualizar renda gerada|     |  X
 - Cliente - Letícia
 - Produto - Wesley
 - Pedido - Renan
-- Ingredientes –Rhyan
+- Ingredientes – Rhyan
 
 
 # ESTILIZAÇÃO DOS HTMLs e RESPONSIVIDADE
