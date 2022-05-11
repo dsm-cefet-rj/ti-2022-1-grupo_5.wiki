@@ -11,6 +11,7 @@ Visualizar produtos   | R    |     |R     |
 Deletar produtos      |   D  |     |D     |
 Atualizar produtos no carrinho| U     |  U   |U     |
 Atualizar valores no carrinho|     |  U   |     |
+Solicitar pedido    |       | C   |     |
 Inserir ingredientes|  UC   |     |     | UC
 Visualizar ingredientes|  R   |     |     | R
 Atualizar ingredientes|   U  |     |     | U
@@ -32,6 +33,7 @@ Visualizar produtos   | X    | X
 Deletar produtos      |     | X    
 Atualizar produtos no carrinho|      |  
 Atualizar valores no carrinho|     |  
+Solicitar pedido    | X | X
 Inserir ingredientes|    |  X   
 Visualizar ingredientes| X   | X   
 Atualizar ingredientes|    | X   
@@ -42,7 +44,7 @@ Visualizar renda gerada|     | X
 ---
 
 # 3. Priorização de Requisitos
-Funcionalidades| Priorização | 
+Priorização| Funcionalidades| 
 :------------: | :----------------: 
  1 | Inserir produtos 
  2 | Visualizar produtos
@@ -56,11 +58,12 @@ Funcionalidades| Priorização |
  10 | Visualizar ingredientes
  11 | Atualizar ingredientes
  12 | Deletar ingredientes
- 13 | Atualizar produtos no carrinho
- 14 | Atualizar valores no carrinho
- 15 | Visualizar histórico de pedidos
- 16 | Visualizar relatório de pedidos
- 17 | Visualizar renda gerada
+ 13 | Solicitar pedido
+ 14 | Atualizar produtos no carrinho
+ 15 | Atualizar valores no carrinho
+ 16 | Visualizar histórico de pedidos
+ 17 | Visualizar relatório de pedidos
+ 18 | Visualizar renda gerada
 ---
 
 
