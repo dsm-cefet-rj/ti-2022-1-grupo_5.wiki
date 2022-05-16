@@ -2,20 +2,20 @@
 Funcionalidades /Entidades| Usuário | Pedidos | Produtos  | Ingredientes
 :------------ | :----------------: | :-----------: | :------------: | :------------:
 Manter conta      | CRUD    |     |     |
-Inserir produtos      |  UC  |     |UC     |
-Visualizar produtos   | R    |     |R     |
-Deletar produtos      |   D  |     |D     |
-Atualizar produtos no carrinho| U     |  U   |U     |
+Inserir produtos      |     |     |UC     |
+Visualizar produtos   |     |     |R     |
+Deletar produtos      |     |     |D     |
+Atualizar produtos no carrinho|      |  U   |     |
 Atualizar valores no carrinho|     |  U   |     |
-Remover produtos do carrinho|   D    |       |      |
+Remover produtos do carrinho|       |   U    |      |
 Solicitar pedido    |       | C   |     |
-Inserir ingredientes|  UC   |     |     | UC
-Visualizar ingredientes|  R   |     |     | R
-Atualizar ingredientes|   U  |     |     | U
-Deletar ingredientes |  D   |     |     | D
-Visualizar histórico de pedidos| R    |   R  |     |
-Visualizar relatório de pedidos|  R   |   R  |     |
-Visualizar renda gerada| R    |     |     |
+Inserir ingredientes|     |     |     | UC
+Visualizar ingredientes|     |     |     | R
+Atualizar ingredientes|     |     |     | U
+Deletar ingredientes |     |     |     | D
+Visualizar histórico de pedidos|     |   R  |     |
+Visualizar relatório de pedidos|     |   R  |     |
+Visualizar renda gerada|     |  R   |     |
 ---
 # 2. Matriz PERFIL x FUNCIONALIDADE
 Funcionalidades/Perfil| Cliente | Administrador| 
@@ -24,15 +24,15 @@ Manter conta     | X    |  X
 Inserir produtos      |   |    X
 Visualizar produtos   | X    | X    
 Deletar produtos      |     | X    
-Atualizar produtos no carrinho|      |  
-Atualizar valores no carrinho|     |  
-Remover produtos do carrinho|  x  |
+Atualizar produtos no carrinho|  X   | X 
+Atualizar valores no carrinho|  X  |  X
+Remover produtos do carrinho|  X  |  X
 Solicitar pedido    | X | X
 Inserir ingredientes|    |  X   
 Visualizar ingredientes| X   | X   
 Atualizar ingredientes|    | X   
 Deletar ingredientes |    | X  
-Visualizar histórico de pedidos| X    | 
+Visualizar histórico de pedidos| X    |  X
 Visualizar relatório de pedidos|    | X  
 Visualizar renda gerada|     | X 
 ---
@@ -41,19 +41,19 @@ Visualizar renda gerada|     | X
 Priorização| Funcionalidades| 
 :------------: | :----------------: 
  1 | Inserir produtos 
- 2 | Visualizar produtos
- 3 | Deletar produtos
- 4 | Manter conta 
- 5 | Inserir ingredientes
- 6 | Visualizar ingredientes
- 7 | Atualizar ingredientes
- 8 | Deletar ingredientes
- 9 | Solicitar pedido
- 10 | Remover produtos do carrinho
- 11 | Atualizar produtos no carrinho
- 12 | Atualizar valores no carrinho
- 13 | Visualizar histórico de pedidos
- 14 | Visualizar relatório de pedidos
+ 2 | Manter conta 
+ 3 | Visualizar produtos 
+ 4 | Atualizar produtos no carrinho
+ 5 | Atualizar valores no carrinho 
+ 6 | Solicitar pedido 
+ 7 | Remover produtos do carrinho 
+ 8 | Inserir ingredientes 
+ 9 | Visualizar ingredientes
+ 10 | Atualizar ingredientes
+ 11 | Visualizar histórico de pedidos 
+ 12 | Visualizar relatório de pedidos 
+ 13 | Deletar produtos
+ 14 | Deletar ingredientes
  15 | Visualizar renda gerada
 ---
 
